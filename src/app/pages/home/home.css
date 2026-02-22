@@ -1,0 +1,35 @@
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?q=80&w=2000")
+        center/cover no-repeat !important;
+}
+
+.hero h1 {
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    color: #f5f5f5;
+}
+.feature-card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card h3 {
+    color: #2B1A12;
+    font-weight: 600;
+}

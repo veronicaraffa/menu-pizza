@@ -1,0 +1,50 @@
+.pizza-card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.pizza-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.15);
+}
+
+.pizza-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.1rem 1.2rem 1.3rem;
+}
+
+.card-body h5 {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.price {
+    color: #E5532D; 
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.qty-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #2B1A12;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.actions {
+    margin-top: 0.8rem;
+}

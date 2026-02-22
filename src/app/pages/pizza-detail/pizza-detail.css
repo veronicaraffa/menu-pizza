@@ -1,0 +1,29 @@
+.pizza-detail-hero {
+    min-height: 100vh;
+    padding: 4rem 0;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(rgba(30,17,12,0.85), rgba(30,17,12,0.85)),
+    url("https://images.unsplash.com/photo-1601924582975-4aacb1d44b42?q=80&w=1600&auto=format&fit=crop")
+    center / cover no-repeat;
+}
+
+.pizza-img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+}
+
+.pizza-title {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.pizza-price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #E5532D;
+    margin-top: 1rem;
+}

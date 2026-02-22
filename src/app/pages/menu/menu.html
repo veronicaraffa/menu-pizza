@@ -1,0 +1,34 @@
+<section class="menu-hero">
+    <div class="container text-center">
+    <h1>Il nostro Menu</h1>
+    <p>
+        Pizze artigianali cotte in forno a legna, impasti a lunga lievitazione e ingredienti selezionati.
+    </p>
+
+    <button
+        class="btn btn-primary btn-lg mt-3 px-4"
+        [disabled]="!hasItemsInCart()"
+        (click)="goToCart()"
+    >
+        Vai al carrello
+    </button>
+
+    <small class="d-block mt-2 text-light opacity-75" *ngIf="!hasItemsInCart()">
+        Seleziona almeno una pizza per continuare
+    </small>
+    </div>
+</section>
+
+<div class="container menu-container">
+    <div class="row g-4">
+    <div class="col-md-4" *ngFor="let pizza of pizzas; trackBy: trackById">
+        <app-pizza-card
+        [pizza]="pizza"
+        (add)="add($event)"
+        (remove)="remove($event)"
+        (open)="openDetail($event)"
+        (delete)="deletePizza($event)"
+        />
+    </div>
+    </div>
+</div>

@@ -1,0 +1,27 @@
+<div class="card h-100 pizza-card" (click)="onOpen()">
+
+
+  <span class="qty-badge" *ngIf="pizza.qty && pizza.qty > 0">
+    Nel carrello: {{ pizza.qty }}
+    </span>
+
+    <img [src]="pizza.image" class="card-img-top" alt="{{ pizza.name }}" />
+
+    <div class="card-body text-center">
+    <h5>{{ pizza.name }}</h5>
+    <p class="price">{{ pizza.price }} €</p>
+
+    <div class="d-flex justify-content-center gap-2 actions" (click)="$event.stopPropagation()">
+        <button class="btn btn-outline-danger btn-sm" (click)="onRemove($event)">-</button>
+        <strong>{{ pizza.qty || 0 }}</strong>
+        <button class="btn btn-outline-success btn-sm" (click)="onAdd($event)">+</button>
+    </div>
+
+    <button
+        class="btn btn-outline-secondary btn-sm mt-2"
+        (click)="onDelete($event)"
+    >
+        Elimina
+    </button>
+    </div>
+</div>
